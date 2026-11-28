@@ -24,4 +24,4 @@ The relevant standard should be effective delivery. An investor should not lose 
 
 ## Related external comment
 
-WhyDRS, *WhyDRS Comment File Number S7-2026-25* (not stored in this repository). See the [Commission's public comment docket for S7-2026-25](https://www.sec.gov/rules-regulations/public-comments/s7-2026-25). A direct public filing link has not been verified.
+- [WhyDRS comment on the proposed Transfer Agent Rules (S7-2026-30)](https://www.sec.gov/comments/S7-2026-30/s7202630-1121439-3990646.pdf), received November 5, 2026.
