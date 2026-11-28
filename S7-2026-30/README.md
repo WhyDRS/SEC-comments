@@ -1,3 +1,9 @@
+# Transfer Agent Rules (S7-2026-30)
+
+[WhyDRS comment on the proposed Transfer Agent Rules](https://www.sec.gov/comments/S7-2026-30/s7202630-1121439-3990646.pdf), received November 5, 2026.
+
+## Original discussion and research notes
+
 Starting thread for work on SECs Proposal to Modernize Transfer Agent Rules
 
 This is exciting! It is the first time in decades that the TA regulations are being seriously considered for meaningful updates, and there have been myriad developments in the technological landscape which warrant this process taking place.

@@ -1,9 +1,7 @@
 ```
-Discussion: https://discord.com/channels/1102309240145707049/1544559279200010331/1549830526913876139
+Discussion: https://github-pending app-dev with push notifs (gets us back into pubscheme)
 Status: Draft
-  live: September 21, 2026
-  file: S7-2026-25
-  href: https://www.sec.gov/files/rules/proposed/2026/33-11430.pdf
+href: https://www.sec.gov/files/rules/proposed/2026/33-11430.pdf
 ```
 
 # Partial Letter
