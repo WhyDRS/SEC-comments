@@ -21,7 +21,3 @@ The relevant standard should be effective delivery. An investor should not lose 
 [^1}: https://www.sec.gov/files/rules/proposed/2026/33-11430.pdf pp65-66
 [^2}: https://www.sec.gov/files/rules/proposed/2026/33-11430.pdf pp97-98, 366-371
 [^3]: https://www.sec.gov/files/rules/proposed/2026/33-11430.pdf pp63, footnote 118
-
-## Related external comment
-
-- [WhyDRS comment on the proposed Transfer Agent Rules (S7-2026-30)](https://www.sec.gov/comments/S7-2026-30/s7202630-1121439-3990646.pdf), received November 5, 2026.
