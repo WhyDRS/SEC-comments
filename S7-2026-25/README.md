@@ -21,3 +21,7 @@ The relevant standard should be effective delivery. An investor should not lose 
 [^1}: https://www.sec.gov/files/rules/proposed/2026/33-11430.pdf pp65-66
 [^2}: https://www.sec.gov/files/rules/proposed/2026/33-11430.pdf pp97-98, 366-371
 [^3]: https://www.sec.gov/files/rules/proposed/2026/33-11430.pdf pp63, footnote 118
+
+## Related external comment
+
+WhyDRS, *WhyDRS Comment File Number S7-2026-25* (not stored in this repository). See the [Commission's public comment docket for S7-2026-25](https://www.sec.gov/rules-regulations/public-comments/s7-2026-25). A direct public filing link has not been verified.
